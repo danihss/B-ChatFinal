@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components{
+    .bg-bichat{
+
+        @apply bg-gradient-to-r from-orange-400 via-orange-500 to-orange-600
+    }
+}
